@@ -1,40 +1,52 @@
 
-# Personal Developer Portfolio
+# Dhinavarshini Chandrasekar – Portfolio
 
-A responsive personal portfolio website developed using HTML5 and CSS3 to showcase my profile, technical skills, projects, and contact information.
+A personal developer portfolio showcasing my technical skills, full-stack development projects, education, certifications and achievements.
 
-## Technologies Used
+## Tech Stack
 - HTML5
 - CSS3
-- Flexbox
-- CSS Grid
-- Media Queries
+- JavaScript
+- Responsive Web Design
 
 ## Features
-- Responsive design
+- Professional introduction and profile
 - About Me section
-- Technical skills
-- Project showcase
-- Social media links
-- Contact information
+- Technical skills showcase
+- Featured projects
+- Education and certifications
+- Achievements
+- Contact information and social links
+- Downloadable resume
 
-## Project Structure
-```text
-Personal-Portfolio/
-├── index.html
-├── style.css
-|-- script.js
-└── README.md
-```
+## Featured Projects
+- **ShesSafe:** Women safety analytics web application.
+- **SpendWise:** Personal expense management application.
+- **IdeaVault:** Project idea management system.
 
-## How to Run
-1. Clone or download the repository.
-2. Open the folder in Visual Studio Code.
-3. Open `index.html`.
-4. Run using Live Server.
+## Skills
+- **Languages:** Python, C, JavaScript, SQL
+- **Frontend:** React.js, HTML5, CSS3
+- **Backend:** Django, Django REST Framework, Flask
+- **Database:** SQLite
+- **Tools:** Git, GitHub, VS Code, Pega Platform
+
+## Getting Started
+
+1. Clone the repository.
+2. Open the project folder in VS Code.
+3. Run `index.html` using Live Server.
 
 ## Author
-**Dhinavarshini**  
+
+**Dhinavarshini Chandrasekar**
+
 Computer Science and Engineering Student
 
-GitHub: https://github.com/codebydhina
+- GitHub: https://github.com/codebydhina
+- LinkedIn: https://linkedin.com/in/dhinavarshini-chandrasekar-5951293b9
+- Email: dhinavarshini2008@gmail.com
+
+---
+
+© 2026 Dhinavarshini Chandrasekar. All Rights Reserved.
